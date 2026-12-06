@@ -19,7 +19,7 @@ export const programme: ProgrammeItem[] = [
     when: '1 October 2026',
     title: 'Membership opens',
     detail:
-      'Foundation membership is open, paid online by card. Join by 30 November 2026 for the 10 per cent launch discount: A$162, or A$81 for students.',
+      'Foundation membership is open, paid online by card: A$180, or A$90 for students, with reduced fees in middle and low income countries.',
     href: '/membership/#join',
   },
   {

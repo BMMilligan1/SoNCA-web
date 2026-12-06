@@ -53,7 +53,7 @@ export const faqs: FaqItem[] = [
     group: 'Membership',
     question: 'How do I join?',
     answer: [
-      'Choose standard or student membership on the membership page and pay online by card through Stripe, our payment provider. You will receive a receipt by email. Reduced fees apply if you live in an economy the World Bank classifies as upper-middle, lower-middle or low income. Join by 30 November 2026 for the 10 per cent launch discount.',
+      'Choose standard or student membership on the membership page and pay online by card through Stripe, our payment provider. You will receive a receipt by email. Reduced fees apply if you live in an economy the World Bank classifies as upper-middle, lower-middle or low income.',
     ],
   },
   {

@@ -14,7 +14,7 @@ const lead =
 const terms = [
   {
     q: 'What does membership cost?',
-    a: `Foundation-year membership is ${membership.currency}${membership.standard}, with a concession rate of ${membership.currency}${membership.concession} for students. Reduced fees apply if you live in an economy the World Bank classifies as upper-middle, lower-middle or low income (see Reduced fees above). Join by ${membership.launchCloses} and a ${membership.launchDiscountPct} per cent discount applies to all rates, including ${membership.currency}${membership.launchStandard} standard and ${membership.currency}${membership.launchConcession} for students. Fees are in Australian dollars. The Society is not registered for GST, so no GST is charged.`,
+    a: `Foundation-year membership is ${membership.currency}${membership.standard}, with a concession rate of ${membership.currency}${membership.concession} for students. Reduced fees apply if you live in an economy the World Bank classifies as upper-middle, lower-middle or low income (see Reduced fees above). Fees are in Australian dollars. The Society is not registered for GST, so no GST is charged.`,
   },
   {
     q: 'When does membership run to?',
@@ -84,20 +84,15 @@ const terms = [
           <div class="rate">
             <p class="rate__label">Standard</p>
             <p class="rate__now">
-              {membership.currency}{membership.launchStandard}
-            </p>
-            <p class="rate__was">
-              <s>{membership.currency}{membership.standard}</s> until {membership.launchCloses}
+              {membership.currency}{membership.standard}
             </p>
           </div>
           <div class="rate">
             <p class="rate__label">Concession</p>
             <p class="rate__now">
-              {membership.currency}{membership.launchConcession}
+              {membership.currency}{membership.concession}
             </p>
-            <p class="rate__was">
-              <s>{membership.currency}{membership.concession}</s> · students
-            </p>
+            <p class="rate__was">Students</p>
           </div>
         </div>
 
@@ -108,10 +103,10 @@ const terms = [
 
         <div class="rate-card__ctas">
           <Cta href={links.joinStandard} variant="primary" class="rate-card__cta">
-            Join: standard {membership.currency}{membership.launchStandard}
+            Join: standard {membership.currency}{membership.standard}
           </Cta>
           <Cta href={links.joinConcession} variant="secondary" class="rate-card__cta">
-            Join: student {membership.currency}{membership.launchConcession}
+            Join: student {membership.currency}{membership.concession}
           </Cta>
           <Cta href="#reduced-fees" variant="secondary" class="rate-card__cta rate-card__cta--reduced">
             Middle and low income countries: reduced fees
@@ -133,7 +128,7 @@ const terms = [
         <a href={reducedFees.worldBankUrl}>Country and Lending Groups</a> page. Eligibility is by
         the country where you live, not your nationality, on your own declaration, and the category
         current on the day you pay applies. Students pay half the applicable rate, with a minimum
-        fee of {membership.currency}20 ({membership.currency}18 until {membership.launchCloses}).
+        fee of {membership.currency}20.
       </SectionHeading>
 
       <div class="fee-table">
@@ -149,32 +144,20 @@ const terms = [
           <tbody>
             <tr>
               <th scope="row">High income</th>
-              <td>
-                {membership.currency}{membership.launchStandard}{' '}
-                <span class="fee-table__was">(<s>{membership.currency}{membership.standard}</s>)</span>
-              </td>
-              <td>
-                {membership.currency}{membership.launchConcession}{' '}
-                <span class="fee-table__was">(<s>{membership.currency}{membership.concession}</s>)</span>
-              </td>
+              <td>{membership.currency}{membership.standard}</td>
+              <td>{membership.currency}{membership.concession}</td>
               <td><a href="#join">Standard or student, above</a></td>
             </tr>
             {
               reducedFees.categories.map((c) => (
                 <tr>
                   <th scope="row">{c.label}</th>
-                  <td>
-                    {membership.currency}{c.launch}{' '}
-                    <span class="fee-table__was">(<s>{membership.currency}{c.full}</s>)</span>
-                  </td>
+                  <td>{membership.currency}{c.full}</td>
                   <td>
                     {c.key === 'low' ? (
                       <span>As for other members</span>
                     ) : (
-                      <span>
-                        {membership.currency}{c.launchStudent}{' '}
-                        <span class="fee-table__was">(<s>{membership.currency}{c.student}</s>)</span>
-                      </span>
+                      <span>{membership.currency}{c.student}</span>
                     )}
                   </td>
                   <td>
@@ -200,8 +183,7 @@ const terms = [
         </table>
       </div>
       <p class="fee-table__note">
-        Fees shown are with the {membership.launchDiscountPct} per cent early joining discount, for
-        joining by {membership.launchCloses}; the usual fee is in brackets. Economies the World Bank
+        Economies the World Bank
         does not classify pay the lower-middle income rate. {membership.gstNote}
       </p>
     </div>
