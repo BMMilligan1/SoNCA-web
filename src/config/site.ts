@@ -33,11 +33,7 @@ export const membership = {
   currency: 'A$',
   standard: 180,
   concession: 90,
-  launchStandard: 162,
-  launchConcession: 81,
-  launchDiscountPct: 10,
-  /** D7 — launch-offer closing date. */
-  launchCloses: '30 November 2026',
+  /* The 10 per cent early joining discount (A$162 / A$81) closed on 30 November 2026. */
   /** D4 — membership runs for 12 months from the date of joining. */
   term: '12 months from the date you join',
   /** D5 — the Society is not registered for GST. */
@@ -47,18 +43,17 @@ export const membership = {
 /**
  * Reduced fees by World Bank income category, decided by the committee out of
  * session on 16 November 2026. Students pay half the applicable rate, with a
- * floor of A$18 to 30 November 2026 and A$20 from 1 December 2026, so students
- * in low-income economies pay the low-income rate. `launch` is the fee with the
- * 10 per cent early joining discount, which applies to 30 November 2026.
+ * floor of A$20, so students in low-income economies pay the low-income rate.
+ * The 10 per cent early joining discount closed on 30 November 2026.
  * Payment links are in src/config/links.ts (joinReduced).
  */
 export const reducedFees = {
   worldBankUrl:
     'https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups',
   categories: [
-    { key: 'upperMiddle', label: 'Upper-middle income', full: 80, launch: 72, student: 40, launchStudent: 36 },
-    { key: 'lowerMiddle', label: 'Lower-middle income', full: 40, launch: 36, student: 20, launchStudent: 18 },
-    { key: 'low', label: 'Low income', full: 20, launch: 18, student: 20, launchStudent: 18 },
+    { key: 'upperMiddle', label: 'Upper-middle income', full: 80, student: 40 },
+    { key: 'lowerMiddle', label: 'Lower-middle income', full: 40, student: 20 },
+    { key: 'low', label: 'Low income', full: 20, student: 20 },
   ],
 } as const;
 

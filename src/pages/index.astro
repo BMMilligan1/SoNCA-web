@@ -190,16 +190,14 @@ const currentIssue = sortedNewsletters()[0];
         <SectionHeading num="04" eyebrow="Membership" title="What members receive" id="membership" />
         <p class="membership-block__price">
           <span class="membership-block__amount">
-            {membership.currency}{membership.launchStandard}
+            {membership.currency}{membership.standard}
           </span>
           <span class="membership-block__price-note">
-            foundation-year membership, {site.foundingYear} · {membership.currency}{membership.launchConcession}{' '}
+            foundation-year membership, {site.foundingYear} · {membership.currency}{membership.concession}{' '}
             for students
           </span>
           <span class="membership-block__offer">
-            Join by {membership.launchCloses} for the {membership.launchDiscountPct} per cent launch
-            discount (usually {membership.currency}{membership.standard}, or {membership.currency}{membership.concession}{' '}
-            for students). Reduced fees apply in middle and low income countries:{' '}
+            Reduced fees apply in middle and low income countries:{' '}
             <a href="/membership/#reduced-fees">see the rates</a>.
           </span>
         </p>
