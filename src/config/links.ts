@@ -59,6 +59,18 @@ export const links = {
    *  Paste the Humanitix event URL here; `null` shows the button as "Soon". */
   registerSeminar2: 'https://events.humanitix.com/sonca-valuing-water' as string | null,
 
+  /** Recording of the second seminar, Valuing water in natural capital accounting,
+   *  3 December 2026 AEDT (unlisted on YouTube). Paste the youtu.be URL here;
+   *  `null` shows the button as "Recording soon". */
+  seminar2Recording: 'https://youtu.be/xGg9mr9KatI' as string | null,
+
+  /** Slides from the second seminar, 3 December 2026. Set to
+   *  '/downloads/SoNCA-seminar-slides-Valuing-water-3-December-2026.pdf' once the corrected PDF is in public/downloads. */
+  seminar2Slides: null as string | null,
+
+  /** SEEA consultation page for guidance note D7, valuation of water (closes 14 December 2026). */
+  d7Consultation: 'https://seea.un.org/en/consultation-guidance-note-issue-d7',
+
   /** Proposing a seminar or working group: the forms section of the events page. */
   offerSession: '/events/#propose',
 
