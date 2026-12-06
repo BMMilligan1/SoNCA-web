@@ -66,7 +66,7 @@ export const links = {
 
   /** Slides from the second seminar, 3 December 2026. Set to
    *  '/downloads/SoNCA-seminar-slides-Valuing-water-3-December-2026.pdf' once the corrected PDF is in public/downloads. */
-  seminar2Slides: null as string | null,
+  seminar2Slides: '/downloads/SoNCA-seminar-slides-Valuing-water-3-December-2026.pdf' as string | null,
 
   /** SEEA consultation page for guidance note D7, valuation of water (closes 14 December 2026). */
   d7Consultation: 'https://seea.un.org/en/consultation-guidance-note-issue-d7',
