@@ -28,47 +28,21 @@ const involvement = [
       <article class="feature">
         <div class="feature__body">
           <p class="eyebrow"><span class="eyebrow__rule" />Coming next</p>
-          <h2 class="feature__title">Valuing water in natural capital accounting</h2>
+          <h2 class="feature__title">Seminars on ecosystem condition in 2027</h2>
           <p class="lead">
-            What does valuing water have to do with natural capital accounting? And how is the update
-            to the SEEA Central Framework dealing with hard issues like valuation?
+            The next seminars will be on ecosystem condition. Dates will be published here and sent to
+            members once they are set.
           </p>
           <p>
-            Kirsten Oleson presents the draft guidance note on the valuation of water resources (D7),
-            one of the notes now out for consultation in the SEEA Central Framework update. A panel
-            of Silvia Ferrini and Greg Smith then responds, and there is time for questions. Michael Vardon chairs.
-            Comments on the note close on 14 December 2026, so this is also a chance to see how
-            practitioners can have a say.
-          </p>
-          <p>
-            Kirsten Oleson, Silvia Ferrini, Carl Obst and Michael Vardon are among the authors of the
-            note, and this will be declared at the start. The seminar will be recorded and the
-            recording made public.
+            In the meantime, comments on guidance note D7, the valuation of water resources, close on
+            14 December 2026. Anyone can comment, as an individual or for an organisation. The
+            recording and slides from our seminar on the note are below.
           </p>
           <div class="button-row feature__actions">
-            <Cta href={links.registerSeminar2} variant="primary">Register free</Cta>
-            <Cta href={links.seeaUpdate} variant="secondary">The SEEA Central Framework update</Cta>
+            <Cta href={links.d7Consultation} variant="primary">Comment on D7</Cta>
+            <Cta href={links.offerSession} variant="secondary">Propose a seminar</Cta>
           </div>
         </div>
-
-        <dl class="feature__facts">
-          <div>
-            <dt>When</dt>
-            <dd>Wednesday 2 December 2026: 10 am Hawaiʻi, 3 pm New York, 8 pm London, 9 pm Paris, 10 pm Johannesburg and Kigali</dd>
-          </div>
-          <div>
-            <dt>Australia</dt>
-            <dd>Thursday 3 December 2026, 7–8.30 am AEDT (Canberra, Sydney, Hobart)</dd>
-          </div>
-          <div>
-            <dt>Length</dt>
-            <dd>90 minutes, online (Microsoft Teams)</dd>
-          </div>
-          <div>
-            <dt>Who</dt>
-            <dd>Free and open to everyone; the link to join comes with your registration</dd>
-          </div>
-        </dl>
       </article>
     </div>
   </section>
@@ -76,6 +50,32 @@ const involvement = [
   <section class="section section--panel">
     <div class="page">
       <SectionHeading num="01" eyebrow="Past events" title="Seminars and the launch" />
+      <article class="event">
+        <p class="event__when">3 December 2026 (2 December in the Americas, Europe and Africa) · Online via Microsoft Teams</p>
+        <div>
+          <h3>Valuing water in natural capital accounting</h3>
+          <p>
+            The Society’s second seminar. Kirsten Oleson (University of Hawaiʻi at Mānoa) presented
+            guidance note D7 on the valuation of water resources, written for the SEEA Central
+            Framework update, with Silvia Ferrini (University of East Anglia) and Greg Smith (CSIRO)
+            on the panel and Michael Vardon in the chair. Kirsten Oleson, Silvia Ferrini, Carl Obst
+            and Michael Vardon are among the authors of the note.
+          </p>
+          <p class="event__aside">
+            {links.seminar2Recording
+              ? <a href={links.seminar2Recording} target="_blank" rel="noopener">Watch the recording</a>
+              : <span>Recording coming soon</span>}
+            {' \u00b7 '}
+            {links.seminar2Slides
+              ? <a href={links.seminar2Slides} target="_blank" rel="noopener">Read the slides (PDF)</a>
+              : <span>Slides coming soon</span>}
+            {' \u00b7 '}
+            <a href="/features/what-is-the-water-in-an-aquifer-worth/">Kirsten Oleson on the note</a>
+            {' \u00b7 '}
+            <a href={links.d7Consultation} target="_blank" rel="noopener">Comment by 14 December</a>
+          </p>
+        </div>
+      </article>
       <article class="event">
         <p class="event__when">21 October 2026 · Online via Microsoft Teams</p>
         <div>

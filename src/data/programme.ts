@@ -26,7 +26,7 @@ export const programme: ProgrammeItem[] = [
     when: 'August – December 2026',
     title: 'Online professional programme',
     detail:
-      'A regular series of presentations and workshops, including technical sessions tracking the SEEA update. The first seminar, Comparing natural capital accounting frameworks, was held on 21 October 2026; the recording and slides are on the events page. The second, Valuing water in natural capital accounting, is on 3 December 2026 (Australian time). Seminars are free and open to everyone; further dates follow.',
+      'A regular series of presentations and workshops, including technical sessions tracking the SEEA update. The first seminar, Comparing natural capital accounting frameworks, was held on 21 October 2026; the recording and slides are on the events page. The second, Valuing water in natural capital accounting, was held on 3 December 2026 (Australian time). Seminars on ecosystem condition follow in 2027. Seminars are free and open to everyone.',
     href: '/events/',
     status: 'next',
   },
