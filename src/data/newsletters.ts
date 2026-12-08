@@ -18,6 +18,7 @@
  *   html       the issue body.
  */
 import issue202611 from './newsletters/2026-11.html?raw';
+import issue202612 from './newsletters/2026-12.html?raw';
 
 export interface NewsletterIssue {
   slug: string;
@@ -49,6 +50,14 @@ export const sortedNewsletters = (): NewsletterIssue[] =>
   [...newsletters].sort((a, b) => +new Date(b.date) - +new Date(a.date));
 
 export const newsletters: NewsletterIssue[] = [
+  {
+    slug: '2026-12',
+    issue: 2,
+    date: '2026-12-08',
+    headline:
+      'Valuing water: the SEEA consultation on Guidance Note D7, our second seminar, new accounts released in November, and recent papers on water valuation',
+    html: issue202612,
+  },
   {
     slug: '2026-11',
     issue: 1,
