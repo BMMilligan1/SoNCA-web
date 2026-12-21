@@ -90,7 +90,7 @@ export const committee: CommitteeMember[] = [
     summary: 'Lead author and editor of the SEEA; Director, IDEEA Group.',
     affiliation: 'IDEEA Group',
     bio: [
-      'Director of the IDEEA Group and the lead author and editor of the UN System of Environmental-Economic Accounting (SEEA).',
+      'Director of the IDEEA Group and the lead author and editor of the System of Environmental-Economic Accounting (SEEA).',
       'He previously headed Australia’s national accounts and now works to narrow the gap between national and corporate approaches to natural capital accounting and to reconcile the perspectives of accountants and economists on valuation.',
       'He presented on the SEEA Central Framework update at the Society’s launch seminar.',
     ],

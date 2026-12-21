@@ -23,7 +23,7 @@ export const programme: ProgrammeItem[] = [
     href: '/membership/#join',
   },
   {
-    when: 'August – December 2026',
+    when: 'August 2026 – 2027',
     title: 'Online professional programme',
     detail:
       'A regular series of presentations and workshops, including technical sessions tracking the SEEA update. The first seminar, Comparing natural capital accounting frameworks, was held on 21 October 2026; the recording and slides are on the events page. The second, Valuing water in natural capital accounting, was held on 3 December 2026 (Australian time). Seminars on ecosystem condition follow in 2027. Seminars are free and open to everyone.',
@@ -31,24 +31,24 @@ export const programme: ProgrammeItem[] = [
     status: 'next',
   },
   {
-    when: 'Late 2026',
+    when: '2027',
     title: 'Member consultation',
     detail:
       'Members are consulted on the draft competency framework and on the Society’s professional priorities.',
     href: '/priorities/',
   },
   {
-    when: 'June 2027 or later',
+    when: 'Late June 2027',
     title: 'Inaugural conference',
     detail:
-      'One to two days of presentations and papers, with a reduced registration rate for members. The date will be confirmed in December 2026.',
+      'Two days of presentations and papers in Canberra, with a reduced registration rate for members. Dates and registration will follow in the new year.',
     href: '/events/',
   },
   {
-    when: '2027',
+    when: 'Late June 2027',
     title: 'First annual general meeting',
     detail:
-      'Election of the committee in accordance with the rules, and publication of the foundation-year report.',
+      'Held at the inaugural conference: election of the committee in accordance with the rules, and publication of the foundation-year report.',
     href: '/leadership/',
   },
 ];
@@ -118,7 +118,7 @@ export const priorities: { title: string; detail: string }[] = [
   {
     title: 'Hold the inaugural conference',
     detail:
-      'A first gathering of the profession, in June 2027 or later, with presentation materials and selected papers published afterwards.',
+      'A first gathering of the profession, in Canberra in late June 2027, with presentation materials and selected papers published afterwards.',
   },
   {
     title: 'Establish sustainable governance and member services',
